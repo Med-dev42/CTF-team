@@ -1,6 +1,9 @@
 # CTF Team Tasks
 ## The first task:
 
+# what is CTF? and what we doing?!
+CTF (Capture The Flag) is a cybersecurity competition. You get challenges containing a vulnerability or a puzzle, and when you solve one you find a hidden piece of text called a flag, which earns you points.
+
 | Member | Category | Task | exprance |
 |---|---|---|---|
 | Mohamed | Crypto/ Forensics/ Misc  | + | + | 
@@ -21,4 +24,4 @@
 
 `Note: "Pwn" isn't exactly an abbreviation; it’s a term used by hackers, derived from "own" (to take control of). In the context of CTFs, it refers to "Binary Exploitation."`
 
-## exercise for STF preparation:
+## exercise for CTF preparation:
