@@ -8,7 +8,7 @@
 | Oussama Lamarti | Pwn | Exploiting a memory error | C / gdb / pwntools |
 | Ossama Sabihi | Rev | Understanding a program without its source code | C / Ghidra|
 
-## Hints for each category
+## Hints for each category:
 
 | Tasks     | Concepts |
 |-----------|----------|
@@ -20,3 +20,5 @@
 | Crypto    | **Cryptography:** break weak encryption (XOR, RSA). |
 
 `Note: "Pwn" isn't exactly an abbreviation; it’s a term used by hackers, derived from "own" (to take control of). In the context of CTFs, it refers to "Binary Exploitation."`
+
+## exercise for STF preparation:
