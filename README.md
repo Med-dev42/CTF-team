@@ -36,51 +36,51 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                           | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [CTFtime]() | Easy          | ❌      |
-| [ACL]()         | Easy          | ❌      |
-| [Classic]() | Easy          | ❌      |
+| [NothingHere]() | Easy          | ❌      |
+| [NothingHere]()         | Easy          | ❌      |
+| [NothingHere]() | Easy          | ❌      |
 
 ## Crypto
 
 | Challenge                                                                                                                         | Difficulty | finish? |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [Trenbolone Acetate]() | Easy       | ❌      |
-| [Depo Testosterone]()  | Easy       | ❌      |
-| [Rawnis]()             | Easy       | ❌      |
+| [NothingHere]() | Easy       | ❌      |
+| [NothingHere]()  | Easy       | ❌      |
+| [NothingHere]()             | Easy       | ❌      |
 
 ## Pwn
 
 | Challenge                                                                                                                             | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [SpermPwn]()                 | Easy       | ❌      |
-| [fizzbuzz]()                 | Easy       | ❌      |
-| [average_todo_app]() | Easy       | ❌      |
+| [NothingHere]()                 | Easy       | ❌      |
+| [NothingHere]()                 | Easy       | ❌      |
+| [NothingHere]() | Easy       | ❌      |
 
 
 ## Rev
 
 | Challenge                                                                                                                         | Difficulty | finish? |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [easy_license]() | Easy       | ❌      |
-| [pengolius]()       | Easy     | ❌      |
-| [peroxide]()         | Easy    | ❌      |
+| [NothingHere]() | Easy       | ❌      |
+| [NothingHere]()       | Easy     | ❌      |
+| [NothingHere]()         | Easy    | ❌      |
 
 
 ## Forensics
 
 | Challenge                                                                                                                        | Difficulty | finish? |
 | -------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [Inception]()         | Easy       | ❌      |
-| [lqri3a]()               | Easy     | ❌      |
-| [3aseeeeeeeema]() | Easy     | ❌      |
+| [NothingHere]()         | Easy       | ❌      |
+| [NothingHere]()               | Easy     | ❌      |
+| [NothingHere]() | Easy     | ❌      |
 
 ## Misc
 
 | Challenge                                                                                                                            | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------- |
-| [Secure Library]()    | Easy       | ❌      |
-| [pyJail]()                   | Easy     | ❌      |
-| [QRupted Code]()     | Easy     | ❌      |
+| [NothingHere]()    | Easy       | ❌      |
+| [NothingHere]()                   | Easy     | ❌      |
+| [NothingHere]()     | Easy     | ❌      |
 
 
 `Team members: You must complete this exercise and grasp all the concepts it contains!!`
