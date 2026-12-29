@@ -86,6 +86,10 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 `Team members: You must complete this exercise and grasp all the concepts it contains!!`
 
+| Challenge                                                                                                                            | Difficulty | finish? |
+| ------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------- |
+| [linux and terminal](https://overthewire.org/wargames/bandit/bandit0.html)    | Easy       | ❌      |
+
 ## The Winning Plan:
 
 
