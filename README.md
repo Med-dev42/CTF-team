@@ -84,3 +84,6 @@ this part is not finish!!!
 
 
 ## after CTF?
+### jeopardy
+
+### attack - defense
