@@ -25,7 +25,8 @@ CTF (Capture The Flag) is a cybersecurity competition. You get challenges contai
 `Note: "Pwn" isn't exactly an abbreviation; it’s a term used by hackers, derived from "own" (to take control of). In the context of CTFs, it refers to "Binary Exploitation."`
 
 ## exercise for CTF preparation:
-the first task (WEB):
+### before everything: use hack the box for more exercise!
+this part is not finish!!!
 ## Web
 
 | Challenge                                                                                                           | Difficulty | finish? |
