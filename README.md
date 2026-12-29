@@ -31,6 +31,7 @@ this part is not finish!!!
 You will fail over and over again during your learning phase — after that, you just have to keep learning more!
 
 You don't need to finish all these exercises on the first try. It's normal! Just lose, and learn from it!
+
 `dead line this exercises: 29\01\2027` 
 ## Web
 
