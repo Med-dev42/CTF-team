@@ -31,9 +31,9 @@ this part is not finish!!!
 
 | Challenge                                                                                                           | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [CTFtime](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Web/CTFtime) | x          | ❌      |
-| [ACL](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Web/ACL)         | x          | ❌      |
-| [Classic](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Web/Classic) | x          | ❌      |
+| [CTFtime](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Web/CTFtime) | Easy          | ❌      |
+| [ACL](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Web/ACL)         | Easy          | ❌      |
+| [Classic](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Web/Classic) | Easy          | ❌      |
 
 ## Crypto
 
@@ -41,7 +41,7 @@ this part is not finish!!!
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
 | [Trenbolone Acetate](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Crypto/chall00) | Easy       | ❌      |
 | [Depo Testosterone](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Crypto/chall01)  | Easy       | ❌      |
-| [Rawnis](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Crypto/chall02)             | Hard       | ❌      |
+| [Rawnis](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Crypto/chall02)             | Easy       | ❌      |
 
 ## Pwn
 
@@ -50,34 +50,33 @@ this part is not finish!!!
 | [SpermPwn](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Pwn/SpermPwn)                 | Easy       | ❌      |
 | [fizzbuzz](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Pwn/fizzbuzz)                 | Easy       | ❌      |
 | [average_todo_app](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Pwn/average_todo_app) | Easy       | ❌      |
-| [burg](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Pwn/burg)                         | Medium     | ❌      |
+
 
 ## Rev
 
 | Challenge                                                                                                                         | Difficulty | finish? |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
 | [easy_license](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/easy_license) | Easy       | ❌      |
-| [pengolius](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/pengolius)       | Medium     | ❌      |
-| [peroxide](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/peroxide)         | Medium     | ❌      |
-| [ferric](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/ferric)             | Medium     | ❌      |
-| [webserv](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/webserve)          | Hard       | ❌      |
+| [pengolius](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/pengolius)       | Easy     | ❌      |
+| [peroxide](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/peroxide)         | Easy    | ❌      |
+
 
 ## Forensics
 
 | Challenge                                                                                                                        | Difficulty | finish? |
 | -------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [Inception](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/DFIR/Inception)         | Hard       | ❌      |
-| [lqri3a](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/DFIR/lqri3a)               | Medium     | ❌      |
-| [3aseeeeeeeema](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/DFIR/3aseeeeeeeema) | Medium     | ❌      |
+| [Inception](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/DFIR/Inception)         | Easy       | ❌      |
+| [lqri3a](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/DFIR/lqri3a)               | Easy     | ❌      |
+| [3aseeeeeeeema](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/DFIR/3aseeeeeeeema) | Easy     | ❌      |
 
 ## Misc
 
 | Challenge                                                                                                                            | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------- |
 | [Secure Library](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Misc/secureLibrary)    | Easy       | ❌      |
-| [pyJail](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Misc/pyJail)                   | Medium     | ❌      |
-| [QRupted Code](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Misc/QRupted%20Code)     | Medium     | ❌      |
-| [Insanity Check](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Misc/Insanity%20Check) | Hard       | ❌      |
+| [pyJail](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Misc/pyJail)                   | Easy     | ❌      |
+| [QRupted Code](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Misc/QRupted%20Code)     | Easy     | ❌      |
+
 
 `Team members: You must complete this exercise and grasp all the concepts it contains!!`
 
