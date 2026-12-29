@@ -28,3 +28,6 @@ CTF (Capture The Flag) is a cybersecurity competition. You get challenges contai
 
 
 ## The Winning Plan:
+
+
+## after CTF?
