@@ -27,55 +27,59 @@ CTF (Capture The Flag) is a cybersecurity competition. You get challenges contai
 ## exercise for CTF preparation:
 ### before everything: use hack the box for more exercises!
 this part is not finish!!!
+
+You will fail over and over again during your learning phase — after that, you just have to keep learning more!
+
+You don't need to finish all these exercises on the first try. It's normal! Just lose, and learn from it!
 ## Web
 
 | Challenge                                                                                                           | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [CTFtime](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Web/CTFtime) | Easy          | ❌      |
-| [ACL](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Web/ACL)         | Easy          | ❌      |
-| [Classic](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Web/Classic) | Easy          | ❌      |
+| [CTFtime]() | Easy          | ❌      |
+| [ACL]()         | Easy          | ❌      |
+| [Classic]() | Easy          | ❌      |
 
 ## Crypto
 
 | Challenge                                                                                                                         | Difficulty | finish? |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [Trenbolone Acetate](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Crypto/chall00) | Easy       | ❌      |
-| [Depo Testosterone](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Crypto/chall01)  | Easy       | ❌      |
-| [Rawnis](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Crypto/chall02)             | Easy       | ❌      |
+| [Trenbolone Acetate]() | Easy       | ❌      |
+| [Depo Testosterone]()  | Easy       | ❌      |
+| [Rawnis]()             | Easy       | ❌      |
 
 ## Pwn
 
 | Challenge                                                                                                                             | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [SpermPwn](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Pwn/SpermPwn)                 | Easy       | ❌      |
-| [fizzbuzz](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Pwn/fizzbuzz)                 | Easy       | ❌      |
-| [average_todo_app](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Pwn/average_todo_app) | Easy       | ❌      |
+| [SpermPwn]()                 | Easy       | ❌      |
+| [fizzbuzz]()                 | Easy       | ❌      |
+| [average_todo_app]() | Easy       | ❌      |
 
 
 ## Rev
 
 | Challenge                                                                                                                         | Difficulty | finish? |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [easy_license](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/easy_license) | Easy       | ❌      |
-| [pengolius](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/pengolius)       | Easy     | ❌      |
-| [peroxide](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Reverse/peroxide)         | Easy    | ❌      |
+| [easy_license]() | Easy       | ❌      |
+| [pengolius]()       | Easy     | ❌      |
+| [peroxide]()         | Easy    | ❌      |
 
 
 ## Forensics
 
 | Challenge                                                                                                                        | Difficulty | finish? |
 | -------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [Inception](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/DFIR/Inception)         | Easy       | ❌      |
-| [lqri3a](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/DFIR/lqri3a)               | Easy     | ❌      |
-| [3aseeeeeeeema](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/DFIR/3aseeeeeeeema) | Easy     | ❌      |
+| [Inception]()         | Easy       | ❌      |
+| [lqri3a]()               | Easy     | ❌      |
+| [3aseeeeeeeema]() | Easy     | ❌      |
 
 ## Misc
 
 | Challenge                                                                                                                            | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------- |
-| [Secure Library](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Misc/secureLibrary)    | Easy       | ❌      |
-| [pyJail](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Misc/pyJail)                   | Easy     | ❌      |
-| [QRupted Code](https://github.com/AkaSec-1337-CyberSecurity-Club/cyberodyssey_2024_qualifications/tree/main/Misc/QRupted%20Code)     | Easy     | ❌      |
+| [Secure Library]()    | Easy       | ❌      |
+| [pyJail]()                   | Easy     | ❌      |
+| [QRupted Code]()     | Easy     | ❌      |
 
 
 `Team members: You must complete this exercise and grasp all the concepts it contains!!`
