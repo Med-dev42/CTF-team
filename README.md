@@ -37,6 +37,8 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                           | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
+| [video Learning]() | Easy       | ❌      |
+| [video Learning]()  | Easy       | ❌      |
 | [NothingHere]() | Easy          | ❌      |
 | [NothingHere]()         | Easy          | ❌      |
 | [NothingHere]() | Easy          | ❌      |
@@ -45,6 +47,8 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                                         | Difficulty | finish? |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
+| [video Learning]() | Easy       | ❌      |
+| [video Learning]()  | Easy       | ❌      |
 | [NothingHere]() | Easy       | ❌      |
 | [NothingHere]()  | Easy       | ❌      |
 | [NothingHere]()             | Easy       | ❌      |
@@ -53,6 +57,8 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                                             | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
+| [video Learning]() | Easy       | ❌      |
+| [video Learning]()  | Easy       | ❌      |
 | [NothingHere]()                 | Easy       | ❌      |
 | [NothingHere]()                 | Easy       | ❌      |
 | [NothingHere]() | Easy       | ❌      |
@@ -62,6 +68,8 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                                         | Difficulty | finish? |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
+| [video Learning]() | Easy       | ❌      |
+| [video Learning]()  | Easy       | ❌      |
 | [NothingHere]() | Easy       | ❌      |
 | [NothingHere]()       | Easy     | ❌      |
 | [NothingHere]()         | Easy    | ❌      |
@@ -71,6 +79,8 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                                        | Difficulty | finish? |
 | -------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
+| [video Learning]() | Easy       | ❌      |
+| [video Learning]()  | Easy       | ❌      |
 | [NothingHere]()         | Easy       | ❌      |
 | [NothingHere]()               | Easy     | ❌      |
 | [NothingHere]() | Easy     | ❌      |
@@ -79,6 +89,8 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                                            | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------- |
+| [video Learning]() | Easy       | ❌      |
+| [video Learning]()  | Easy       | ❌      |
 | [NothingHere]()    | Easy       | ❌      |
 | [NothingHere]()                   | Easy     | ❌      |
 | [NothingHere]()     | Easy     | ❌      |
