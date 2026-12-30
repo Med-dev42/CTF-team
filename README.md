@@ -64,10 +64,10 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 | [video Learning 4](https://youtu.be/E4ZWJsGySoY?si=sNW3Fpf1pImaWCl1) | Easy          | ❌      |
 | [video Learning 5](https://youtu.be/vO1Uj2v3r7I?si=Nj9tHIPuORbz7iy7) | Easy          | ❌      |
 | [video Learning 6](https://youtu.be/4zut2Mjgh5M?si=DzWcNUmhS6B41rmC) | Easy          | ❌      |
-| [video Learning 7](https://youtu.be/0CFWHjc4B-I?si=rWuG7B4uYwZueqYI) | Medium          | ❌      |
-| [video Learning 8](https://youtu.be/NAUA1EB-TZg?si=SftMWmJwur4jQp4I) | Medium          | ❌      |
-| [video Learning 9](https://youtu.be/NAUA1EB-TZg?si=ibxaLIdJrIBRoGKk) | Medium         | ❌      |
-| [video Learning 10](https://youtu.be/KgDeMJNK5BU?si=isMMhoNRLL4ol427) |  Medium          | ❌      |
+| [video Learning 7](https://youtu.be/0CFWHjc4B-I?si=rWuG7B4uYwZueqYI) |  Easy         | ❌      |
+| [video Learning 8](https://youtu.be/NAUA1EB-TZg?si=SftMWmJwur4jQp4I) |  Easy      | ❌      |
+| [video Learning 9](https://youtu.be/NAUA1EB-TZg?si=ibxaLIdJrIBRoGKk) |   Easy       | ❌      |
+| [video Learning 10](https://youtu.be/KgDeMJNK5BU?si=isMMhoNRLL4ol427) |   Easy       | ❌      |
 | [project 1]() | Easy          | ❌      |
 | [report 1]() | Medium          | ❌      |
 
@@ -78,18 +78,19 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                                         | Difficulty | finish? |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [video Learning 1]() | Easy       | ❌      |
-| [video Learning 2]() | Easy       | ❌      |
-| [video Learning 3]() | Easy          | ❌      |
-| [video Learning 4]() | Easy          | ❌      |
-| [video Learning 5]() | Easy          | ❌      |
-| [video Learning 6]() | Easy          | ❌      |
-| [video Learning 7]() | Medium          | ❌      |
-| [video Learning 8]() | Medium          | ❌      |
-| [video Learning 9]() | Medium         | ❌      |
-| [video Learning 10]() |  Medium          | ❌      |
-| [project 1]() | Easy          | ❌      |
-| [report 1]() | Medium          | ❌      |
+| [video Learning 1](https://youtu.be/MhkVkOpj5OI?si=XJetkknaDxGKjQrs) | Medium       | ❌      |
+| [video Learning 2](https://youtu.be/ugNTZFnlWLQ?si=EkRHf0N53f445VvD) | Medium      | ❌      |
+| [video Learning 3](https://youtu.be/BRnMRdQJVeo?si=00__YtdSyh2r-anE) | Medium          | ❌      |
+| [video Learning 4](https://youtu.be/_X8kPvyLfU0?si=O3dm9rXQlkHo8ORj) | Medium          | ❌      |
+| [video Learning 5](https://youtu.be/OExP_vNCrow?si=ihbYPVDq74AFK6n6) | Medium          | ❌      |
+| [video Learning 6](https://www.youtube.com/live/6E4EQHCGjJc?si=9ILJ_UXk7W6CrsGy) | Medium          | ❌      |
+| [video Learning 7](https://youtu.be/EqcM7w86ATQ?si=qbjMc70KaAWKav4z) | Medium          | ❌      |
+| [video Learning 8](https://youtu.be/G7yqzz_3cZI?si=I4unsZWLMUts3OnE) | Medium          | ❌      |
+| [video Learning 9](https://youtu.be/5FXrCHLAJZM?si=At6gxLjBcH3TuNsz) | Medium         | ❌      |
+| [video Learning 10](https://youtu.be/WWiSES8eRqI?si=q9ybzQuDCOYBli0w) |  Medium          | ❌      |
+| [video Learning 11](https://www.youtube.com/live/73zS1z5LMoE?si=NogEM9ARvOV5PJSr) |  Medium          | ❌      |
+| [project 1]() | Medium          | ❌      |
+| [report 1]() | Easy          | ❌      |
 
 `you have problem :)? just tell me!!`
 
@@ -97,16 +98,7 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                                         | Difficulty | finish? |
 | --------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [video Learning 1](https://youtu.be/MzlZIJjqsVE?si=3ThXRE5A1fn5V7Fm) | Easy       | ❌      |
-| [video Learning 2](https://youtu.be/P65MDY1GZ_k?si=7P4uKkeodjBTJOFe) | Easy       | ❌      |
-| [video Learning 3](https://youtu.be/nxqQqLZhM-I?si=DmA1bxP8RCCYycbb) | Easy          | ❌      |
-| [video Learning 4](https://youtu.be/ChsnnAqnNCE?si=1F95i-Vph5u1rdmH) | Easy          | ❌      |
-| [video Learning 5](https://youtu.be/2QwS-ChXHtQ?si=sJMm5hPltgcbqPuJ) | Easy          | ❌      |
-| [video Learning 6](https://youtu.be/D0rLu4OlOA0?si=jKsSebWrxlVqbS2a) | Easy          | ❌      |
-| [video Learning 7](https://youtu.be/e5M5JlH1Xfg?si=weBuW4cYAjjSGvLG) | Medium          | ❌      |
-| [video Learning 8](https://youtu.be/mT8Zsl8orM0?si=2tRV1aYvJtiG_-6f) | Medium          | ❌      |
-| [video Learning 9](https://youtu.be/ej-0vYaxVRM?si=KGeJT6VDQzOsPqsb) | Medium         | ❌      |
-| [video Learning 10](https://youtu.be/VUl5IpV92Rc?si=clepROEIG8ZQK5Eh) |  Medium          | ❌      |
+| [FULL COURSE](https://youtube.com/playlist?list=PL1H1sBF1VAKVRlJUEMofjo0dpThejHqN8&si=oZmHK6GIwnjy5nrR) | Hard       | ❌      |
 | [project 1]() | Easy          | ❌      |
 | [report 1]() | Medium          | ❌      |
 
@@ -116,21 +108,17 @@ You don't need to finish all these exercises on the first try. It's normal! Just
 
 | Challenge                                                                                                                        | Difficulty | finish? |
 | -------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- |
-| [video Learning]() | Easy       | ❌      |
-| [video Learning]()  | Easy       | ❌      |
-| [NothingHere]()         | Easy       | ❌      |
-| [NothingHere]()               | Easy     | ❌      |
-| [NothingHere]() | Easy     | ❌      |
+| [FULL COURSE](https://youtube.com/playlist?list=PL1H1sBF1VAKUOp_TVZiOTGt4nB74So8sv&si=0DiZ1VOl1Oa5f_5w) | Hard       | ❌      |
+| [project 1]() | Easy          | ❌      |
+| [report 1]() | Medium          | ❌      |
 
 ## Misc
 
 | Challenge                                                                                                                            | Difficulty | finish? |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------- |
-| [video Learning]() | Easy       | ❌      |
-| [video Learning]()  | Easy       | ❌      |
-| [NothingHere]()    | Easy       | ❌      |
-| [NothingHere]()                   | Easy     | ❌      |
-| [NothingHere]()     | Easy     | ❌      |
+| [FULL COURSE](https://youtube.com/playlist?list=PL_fxZET932aWkWcpnjw6fHYbsKOz749jy&si=VU9siUET1qUM1e3e) | Hard       | ❌      |
+| [project 1]() | Easy          | ❌      |
+| [report 1]() | Medium          | ❌      |
 
 
 `Team members: You must complete this exercise and grasp all the concepts it contains!!`
